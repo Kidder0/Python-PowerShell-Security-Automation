@@ -1,0 +1,9 @@
+indicator_type,indicator,defanged_indicator,source,line_number
+email,support-alert@example.com,support-alert[@]example[.]com,data\sample_iocs.txt,3
+url,http://login-security.example.com/session?id=labcase,hxxp[:]//login-security[.]example[.]com/session?id=labcase,data\sample_iocs.txt,4
+url,https://198.51.100.88/update.exe,hxxps[:]//198[.]51[.]100[.]88/update[.]exe,data\sample_iocs.txt,5
+domain,downloads.example.net,downloads[.]example[.]net,data\sample_iocs.txt,6
+ip,203.0.113.25,203[.]0[.]113[.]25,data\sample_iocs.txt,7
+hash,44d88612fea8a8f36de82e1278abb02f,44d88612fea8a8f36de82e1278abb02f,data\sample_iocs.txt,8
+hash,275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f,275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f,data\sample_iocs.txt,9
+email,soc-triage@example.org,soc-triage[@]example[.]org,data\sample_iocs.txt,10

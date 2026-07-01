@@ -1,0 +1,7 @@
+Account,DisplayName,Enabled,LastLogon,Privileged,MFAEnabled,PasswordLastSet,Department
+jdoe,Jordan Doe,True,2026-01-15,True,True,2025-12-15,IT
+asmith,Avery Smith,True,2025-08-10,False,True,2025-09-01,Finance
+svc-backup,Service Backup,True,2026-01-10,True,,2025-01-05,IT
+disabled.contractor,Disabled Contractor,False,2025-03-01,False,False,2024-12-15,Operations
+temp.user,Temp User,True,2025-01-20,False,,2025-01-20,Support
+security.reader,Security Reader,True,2026-01-14,True,True,2026-01-01,Security

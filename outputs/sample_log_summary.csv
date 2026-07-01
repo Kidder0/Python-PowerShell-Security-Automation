@@ -1,0 +1,9 @@
+finding_type,timestamp,account,source_ip,event_count,severity,details
+failed_login_spike,2026-01-15 08:12:11,"admin, oracle",203.0.113.25,3,high,"3 failed logins from one source across account(s): admin, oracle"
+invalid_user_targeting,2026-01-15 08:12:11,"admin, oracle",203.0.113.25,2,medium,"Source attempted invalid or unusual account name(s): admin, oracle"
+failed_login_spike,2026-01-15 08:17:31,jdoe,198.51.100.44,3,high,3 failed logins from one source across account(s): jdoe
+repeated_account_failures,2026-01-15 08:17:31,jdoe,198.51.100.44,3,medium,3 failed login attempts for jdoe from 198.51.100.44
+success_after_failures,2026-01-15 08:19:12,jdoe,198.51.100.44,4,critical,Successful login for jdoe after 3 failures within 30 minutes
+failed_login_spike,2026-01-15 09:22:10,svc-backup,203.0.113.77,4,high,4 failed logins from one source across account(s): svc-backup
+repeated_account_failures,2026-01-15 09:22:10,svc-backup,203.0.113.77,4,medium,4 failed login attempts for svc-backup from 203.0.113.77
+invalid_user_targeting,2026-01-15 10:05:05,test,198.51.100.88,1,medium,Source attempted invalid or unusual account name(s): test

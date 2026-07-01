@@ -1,0 +1,7 @@
+hash,hash_type,verdict,confidence,malware_family,recommended_action,source
+d41d8cd98f00b204e9800998ecf8427e,MD5,clean,high,,Document as known benign empty-file hash in this lab.,local_mock_reputation_table
+44d88612fea8a8f36de82e1278abb02f,MD5,malicious,high,EICAR-Test-File,"Isolate host in a real workflow; in this lab, record the detection only.",local_mock_reputation_table
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f,SHA256,malicious,high,EICAR-Test-File,Escalate for malware triage in a real workflow; do not execute samples.,local_mock_reputation_table
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,SHA256,clean,high,,Document as known benign empty-content SHA256 hash in this lab.,local_mock_reputation_table
+5d41402abc4b2a76b9719d911017c592,MD5,suspicious,medium,,"Review file path, signer, host timeline, and related alerts.",local_mock_reputation_table
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,SHA256,unknown,low,,Treat as unknown; collect file metadata and submit through approved tooling.,local_mock_reputation_table

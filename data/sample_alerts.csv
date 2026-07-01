@@ -1,0 +1,6 @@
+AlertID,Timestamp,Category,Indicator,Source,Title,Description
+ALERT-001,2026-01-15 08:20:00,Suspicious Login,198.51.100.44,SIEM,Successful login after repeated failures,Multiple failed logons followed by a successful remote interactive logon
+ALERT-002,2026-01-15 09:05:00,Phishing,http://login-security.example.com/session,Email Security,Credential phishing URL detected,User reported a suspicious message containing a credential-harvesting link
+ALERT-003,2026-01-15 09:30:00,Malware Hash,44d88612fea8a8f36de82e1278abb02f,EDR,Known test malware hash detected,Lab EICAR-style hash matched local mock reputation table
+ALERT-004,2026-01-15 10:10:00,PowerShell,powershell.exe,EDR,Suspicious PowerShell command,Encoded PowerShell command observed in sanitized command-line telemetry
+ALERT-005,2026-01-15 10:45:00,Privilege Change,jdoe,Identity,Privileged group membership change,User added to a privileged group in lab identity data

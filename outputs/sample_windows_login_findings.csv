@@ -1,0 +1,7 @@
+"FindingType","Timestamp","Account","SourceIP","EventCount","Severity","Details"
+"UnusualAccountTargeted","2026-01-15T08:12:10","admin","203.0.113.25","2","Medium","Failed login activity targeted an unusual or sensitive account name."
+"UnusualAccountTargeted","2026-01-15T08:13:41","oracle","203.0.113.25","1","Medium","Failed login activity targeted an unusual or sensitive account name."
+"RepeatedFailedLogins","2026-01-15T08:17:28","jdoe","198.51.100.44","3","High","3 failed login events for account jdoe from 198.51.100.44."
+"SuccessAfterFailures","2026-01-15T08:19:09","jdoe","198.51.100.44","4","Critical","Successful login occurred after 3 failures within 30 minutes."
+"RepeatedFailedLogins","2026-01-15T09:21:02","svc-backup","203.0.113.77","3","High","3 failed login events for account svc-backup from 203.0.113.77."
+"UnusualAccountTargeted","2026-01-15T09:21:02","svc-backup","203.0.113.77","3","Medium","Failed login activity targeted an unusual or sensitive account name."

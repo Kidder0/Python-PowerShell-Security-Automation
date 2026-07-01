@@ -1,0 +1,15 @@
+# Sanitized lab-only Linux authentication log sample. All IPs use documentation ranges.
+Jan 15 08:12:11 lab-linux-01 sshd[2210]: Failed password for invalid user admin from 203.0.113.25 port 55822 ssh2
+Jan 15 08:13:04 lab-linux-01 sshd[2211]: Failed password for invalid user admin from 203.0.113.25 port 55823 ssh2
+Jan 15 08:13:55 lab-linux-01 sshd[2212]: Failed password for invalid user oracle from 203.0.113.25 port 55824 ssh2
+Jan 15 08:17:31 lab-linux-01 sshd[2213]: Failed password for jdoe from 198.51.100.44 port 52001 ssh2
+Jan 15 08:18:02 lab-linux-01 sshd[2214]: Failed password for jdoe from 198.51.100.44 port 52002 ssh2
+Jan 15 08:18:40 lab-linux-01 sshd[2215]: Failed password for jdoe from 198.51.100.44 port 52003 ssh2
+Jan 15 08:19:12 lab-linux-01 sshd[2216]: Accepted password for jdoe from 198.51.100.44 port 52004 ssh2
+Jan 15 09:02:45 lab-linux-01 sshd[2301]: Accepted publickey for analyst from 192.0.2.10 port 49822 ssh2
+Jan 15 09:22:10 lab-linux-01 sshd[2350]: Failed password for svc-backup from 203.0.113.77 port 60111 ssh2
+Jan 15 09:23:10 lab-linux-01 sshd[2351]: Failed password for svc-backup from 203.0.113.77 port 60112 ssh2
+Jan 15 09:24:10 lab-linux-01 sshd[2352]: Failed password for svc-backup from 203.0.113.77 port 60113 ssh2
+Jan 15 09:24:49 lab-linux-01 sshd[2353]: Failed password for svc-backup from 203.0.113.77 port 60114 ssh2
+Jan 15 10:05:05 lab-linux-01 sshd[2410]: Failed password for invalid user test from 198.51.100.88 port 61200 ssh2
+Jan 15 10:07:22 lab-linux-01 sshd[2420]: Accepted publickey for deploy from 192.0.2.22 port 50122 ssh2
